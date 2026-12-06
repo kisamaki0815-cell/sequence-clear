@@ -1,0 +1,31 @@
+{
+  "name": "Sequence Clear | 詰め手順パズル",
+  "short_name": "Sequence Clear",
+  "description": "決まった順番のピースを、どこで・どの向きで置くか。最後の1手で盤面が消し切れる順番を見つけよう。",
+  "start_url": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f6fb",
+  "theme_color": "#f4f6fb",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "brand-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "brand-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "brand-icon-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
